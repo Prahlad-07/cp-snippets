@@ -1,0 +1,15 @@
+inorder - 
+
+
+stack<tree*> st;
+st.push(root)
+cur = root
+while(!st.empty()){
+    if(cur!=NULL)
+        st.push(cur);
+        cur = cur->left;
+    else
+        temp=st.pop()
+        ans.push_back(temp)
+        cur=temp->right
+}
